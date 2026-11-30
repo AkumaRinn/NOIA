@@ -1,46 +1,55 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>NOIA // Archive</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="Assets/noia-logo.svg">
+
+  <!-- Special Elite font -->
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+  <!-- IBM Plex Mono font -->
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <title>NOIA — Internal Administration Portal</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- NAVBAR -->
-  <header>
-    <div class="logo-container">
-      <img src="log.png" alt="Logo" class="logo">
+  <div class="container">
+    <header>
+    <div class="header-left">
+        <img src="Assets/noia-logo.svg" alt="NOIA Seal" width="120">
     </div>
+    <div class="header-right">
+        <h1>NULL ONIRIC INTEGRITY ADMINISTRATION</h1>
+        <p class="subtitle">Internal Administration Portal</p>
+    </div>
+    </header>
+
+
+    <section class="status">
+      <p>SYSTEM STATUS: <span class="ok">STABLE</span></p>
+      <p>ONIRIC INTEGRITY: WITHIN ACCEPTABLE PARAMETERS</p>
+    </section>
+
+    <section class="warning">
+      <p>
+        Unauthorized access or prolonged observation may result in
+        cognitive desynchronization.
+      </p>
+    </section>
 
     <nav>
-      <a href="#">Home</a>
-      <a href="#">Books</a>
-      <a href="#">Merch</a>
-      <a href="#">Contact</a>
+      <ul>
+        <li><a href="admin-bulletin.html">ADMIN BULLETIN</a></li>
+        <li><a href="agency-overview.html">AGENCY OVERVIEW</a></li>
+        <li><a href="matters.html">MATTERS</a></li>
+        <li><a href="directives.html">DIRECTIVES</a></li>
+      </ul>
     </nav>
-  </header>
 
-  <!-- HERO SECTION -->
-  <section class="hero">
-    <h1>Welcome to NOIA</h1>
-    <p>The lost Archives</p>
-    <button>Explore</button>
-  </section>
-
-  <!-- CONTENT -->
-  <section class="content">
-    <div class="card">
-      <h2>Kegare // Dolorbound</h2>
-      <p>When trauma evolves into power, salvation becomes indistinguishable from destruction.</p>
-    </div>
-
-    <div class="card">
-      <h2>Doke // The Jester</h2>
-      <p>They call me crazy for not seing the beauty of insanity. </p>
-    </div>
-  </section>
+    <footer>
+      <p>NOIA © 2026 — Null Oniric Integrity Administration private property</p>
+    </footer>
+  </div>
 
 </body>
 </html>
